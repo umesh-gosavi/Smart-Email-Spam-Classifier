@@ -39,6 +39,7 @@ AI Model Accuracy: 75.0%
 
 ### 🚀 How to Run
 py -m pip install pandas scikit-learn
+
 py spam_detector.py
 
 
