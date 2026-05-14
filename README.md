@@ -25,13 +25,16 @@ No more unwanted emails! 🚫
 | 20 | 10 | 10 | 75% |
 
 ### 📤 Output
+
 === EMAIL SPAM DETECTOR ===
+
 Total Emails: 20
 Spam Emails: 10
 Real Emails: 10
 AI Model Accuracy: 75.0%
 
 === TESTING EMAILS ===
+
 🚫 SPAM → You won a free iPhone click here to claim
 
 ✅ REAL → Please submit your project report by Monday
